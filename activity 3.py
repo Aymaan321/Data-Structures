@@ -1,11 +1,14 @@
-list1 = [4, 6, 2, 8, 9, 1, 5, 3, 7]
-print('Original list: ', list1)
-count = 0
-for i in list1:
-    count += i
-avg = count / len(list1)
-print('Sum: ', count)
-print('Average: ', avg)
-list1.sort()
-print('Smallest element is ', list1[0])
-print('Largest element is ', list1[-1])
+weather = (1, 0, 0, 0, 1, 1, 0)
+sunny = 0
+rainy = 0
+
+for i in range(0, 7):
+    if weather[i] == 0:
+        rainy += 1
+    else:
+        sunny += 1
+
+if sunny > rainy:
+    print('Sunny Weather')
+else:
+    print('Rainy weather')
